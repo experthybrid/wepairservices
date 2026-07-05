@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inquiry | WePair Services</title>
+  <meta name="description" content="Submit an inquiry to WePair Services for California registration renewal, title transfer, duplicate title, replacement stickers, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>WePair Services</span></a>
+    <nav class="nav"><a href="index.html#services">Services</a><a href="index.html#pricing">Pricing</a><a href="index.html#contact">Contact</a><a class="nav-button" href="tel:16194679386">Call Now</a></nav>
+  </header>
+
+  <main class="form-page">
+    <section class="form-hero">
+      <p class="eyebrow">Start here</p>
+      <h1>Vehicle registration inquiry.</h1>
+      <p>Complete the form below and we’ll review your request. You can also call us at <a href="tel:16194679386">(619) 467-9386</a>.</p>
+    </section>
+
+    <section class="form-wrap">
+      <form class="inquiry-form" action="https://formsubmit.co/wepairservices@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New WePair Services Website Inquiry">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+
+        <div class="form-grid">
+          <label>Full Name<input required type="text" name="Full Name" placeholder="Your name"></label>
+          <label>Phone Number<input required type="tel" name="Phone Number" placeholder="(619) 000-0000"></label>
+          <label>Email<input type="email" name="Email" placeholder="you@example.com"></label>
+          <label>Preferred Contact<select name="Preferred Contact"><option>Phone Call</option><option>Text Message</option><option>Email</option></select></label>
+          <label>Service Needed<select required name="Service Needed"><option value="">Select a service</option><option>Registration Renewal</option><option>Title Transfer</option><option>Out-of-State Transfer</option><option>Duplicate Title</option><option>Replacement Registration Card</option><option>Replacement Stickers</option><option>Other</option></select></label>
+          <label>License Plate<input type="text" name="License Plate" placeholder="Optional"></label>
+          <label>VIN<input type="text" name="VIN" placeholder="Optional"></label>
+          <label>Vehicle Year / Make / Model<input type="text" name="Vehicle" placeholder="2020 Toyota Camry"></label>
+        </div>
+
+        <label>Message<textarea name="Message" rows="6" placeholder="Tell us what you need help with. Include any important dates, notices, or DMV paperwork details."></textarea></label>
+
+        <label class="checkbox"><input required type="checkbox" name="Disclaimer Accepted" value="Yes"> I understand WePair Services is an independent registration service, DMV fees are separate, and service fees may apply.</label>
+        <button class="button primary form-button" type="submit">Submit Inquiry</button>
+      </form>
+
+      <aside class="form-side-card">
+        <h2>Need help now?</h2>
+        <p><strong>Call:</strong> <a href="tel:16194679386">(619) 467-9386</a></p>
+        <p><strong>Email:</strong> <a href="mailto:wepairservices@gmail.com">wepairservices@gmail.com</a></p>
+        <p><strong>Address:</strong><br>9758 Campo Rd<br>Spring Valley, CA 91977</p>
+        <p class="small">Monday – Saturday, 10:30 AM – 5:30 PM<br>Friday closure: 1:00 PM – 2:30 PM</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> WePair Services. All rights reserved.</p>
+    <p>WePair Services is an independent licensed vehicle registration service and is not affiliated with the California DMV.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
