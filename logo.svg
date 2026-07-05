@@ -1,0 +1,21 @@
+<svg width="720" height="220" viewBox="0 0 720 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="40" y1="20" x2="205" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B5DBF"/>
+      <stop offset="1" stop-color="#09295B"/>
+    </linearGradient>
+    <linearGradient id="y" x1="72" y1="42" x2="160" y2="154" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE087"/>
+      <stop offset="1" stop-color="#F6B51D"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="22" width="176" height="176" rx="52" fill="url(#g)"/>
+  <circle cx="64" cy="62" r="15" fill="white" fill-opacity=".24"/>
+  <circle cx="166" cy="58" r="22" fill="#F6B51D" fill-opacity=".35"/>
+  <path d="M68 76c19-24 58-25 82-4 24 21 26 59 6 83-21 25-59 28-84 9" stroke="white" stroke-width="15" stroke-linecap="round"/>
+  <path d="M75 145c-18-24-14-58 8-78" stroke="url(#y)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M92 112h53" stroke="white" stroke-width="15" stroke-linecap="round"/>
+  <path d="M126 88l29 24-29 24" stroke="white" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="226" y="107" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="-3" fill="#08285A">WePair</text>
+  <text x="230" y="152" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="5" fill="#F0A900">SERVICES</text>
+</svg>
