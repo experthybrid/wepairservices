@@ -3,60 +3,36 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Start an Inquiry | WePair Services</title>
-  <meta name="description" content="Start a California vehicle registration service inquiry with WePair Services in Spring Valley, CA." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <title>Start Inquiry | WePair Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body class="form-page">
-  <div class="bubbles" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-  <header class="site-header">
-    <a class="brand" href="index.html"><img src="logo.svg" alt="WePair Services logo"></a>
-    <nav class="nav"><a href="index.html#services">Services</a><a href="index.html#pricing">Pricing</a><a href="index.html#contact">Contact</a><a class="nav-button" href="tel:16194679386">Call Now</a></nav>
-  </header>
-
+  <header class="site-header"><a class="brand" href="index.html"><img src="logo.svg" alt="WePair Services logo"></a><nav class="nav"><a href="index.html#services">Services</a><a href="index.html#contact">Contact</a><a class="nav-button" href="tel:16194679386">619-467-9386</a></nav></header>
   <main>
-    <section class="form-hero">
-      <div class="pill"><span></span> WePair Services Inquiry</div>
-      <h1>Tell us what you need.</h1>
-      <p>Submit your information and we’ll review your registration request.</p>
-    </section>
-
+    <section class="form-hero"><p class="eyebrow">Start Online</p><h1>Registration Inquiry</h1><p>Send us your information and we’ll contact you about the next step.</p></section>
     <section class="form-wrap">
       <form class="inquiry-form" action="https://formsubmit.co/wepairservices@gmail.com" method="POST">
         <input type="hidden" name="_subject" value="New WePair Services Website Inquiry">
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_template" value="table">
-
         <div class="form-grid">
-          <label>Full Name<input name="Full Name" required></label>
-          <label>Phone Number<input name="Phone Number" required></label>
-          <label>Email<input type="email" name="Email"></label>
-          <label>Service Needed<select name="Service Needed" required><option value="">Select a service</option><option>Registration Renewal</option><option>Title Transfer</option><option>Out-of-State Transfer</option><option>Duplicate Title</option><option>Replacement Registration Card</option><option>Replacement Stickers</option><option>Other</option></select></label>
-          <label>Vehicle Year<input name="Vehicle Year"></label>
-          <label>Vehicle Make / Model<input name="Vehicle Make Model"></label>
+          <label>First Name<input name="First Name" required></label>
+          <label>Last Name<input name="Last Name" required></label>
+          <label>Phone Number<input name="Phone" type="tel" required></label>
+          <label>Email<input name="Email" type="email"></label>
+          <label>Service Needed<select name="Service Needed" required><option value="">Select one</option><option>Registration Renewal - $35</option><option>Title Transfer - $70</option><option>Out-of-State Transfer - $80</option><option>Duplicate Title - $80</option><option>Replacement Registration Card - $35</option><option>Replacement Stickers - $35</option><option>VIN Verification - $35</option><option>Revive Salvage - $80</option><option>Other / Not Sure</option></select></label>
           <label>License Plate<input name="License Plate"></label>
-          <label>VIN<input name="VIN"></label>
+          <label>VIN<input name="VIN" maxlength="17"></label>
+          <label>Vehicle Year / Make / Model<input name="Vehicle"></label>
         </div>
-        <label>Message<textarea name="Message" rows="6" placeholder="Tell us what you need help with..."></textarea></label>
+        <label>Message / Details<textarea name="Message" rows="5" placeholder="Tell us what you need help with..."></textarea></label>
         <label class="checkbox"><input type="checkbox" required> <span>I understand WePair Services is not the California DMV and DMV fees are separate from service fees.</span></label>
-        <button class="button primary form-button" type="submit">Send Inquiry</button>
+        <button class="button gold form-button" type="submit">Submit Inquiry →</button>
       </form>
-
-      <aside class="form-side-card">
-        <h2>Need help now?</h2>
-        <p>Call us or visit during business hours.</p>
-        <div class="side-pill">(619) 467-9386</div>
-        <p><b>9758 Campo Rd</b><br>Spring Valley, CA 91977</p>
-        <p><b>Monday – Saturday</b><br>10:30 AM – 5:30 PM</p>
-        <p class="small">Friday temporary closure: 1:00 PM – 2:30 PM</p>
-      </aside>
+      <aside class="form-side-card"><img class="side-logo" src="logo.svg" alt="WePair Services logo"><h2>Need it even easier?</h2><p>Give us a call and we’ll walk you through it.</p><a class="side-pill" href="tel:16194679386">619-467-9386</a><p><b>9758 Campo Rd</b><br>Spring Valley, CA 91977</p><p class="small">Monday – Saturday, 10:30 AM – 5:30 PM<br>Friday closure: 1:00 PM – 2:30 PM</p></aside>
     </section>
   </main>
-
-  <footer><p>© <span id="year"></span> WePair Services.</p><p>Independent licensed vehicle registration service. Not affiliated with the California DMV.</p></footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
